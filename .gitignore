@@ -1,0 +1,23 @@
+# Local Secrets & Credentials
+/config/secrets.php
+/config/db.php
+/config/mail.php
+
+# User Uploaded Files (keep security .htaccess)
+uploads/resumes/*
+uploads/logos/*
+uploads/photos/*
+!uploads/.htaccess
+
+
+# Logs & Temp Files
+*.log
+*.tmp
+*.bak
+
+# OS & Editor Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

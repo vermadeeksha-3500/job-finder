@@ -1,0 +1,14 @@
+# ==============================================================================
+# JobPortal Root Apache Configuration
+# Direct access to internal directories (/config, /includes) aur directory listing block karein
+# ==============================================================================
+
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct browser access to /config and /includes directories and their files
+    RewriteRule ^(config|includes)(/.*)?$ - [F,L,NC]
+</IfModule>
